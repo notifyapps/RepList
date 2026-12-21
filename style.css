@@ -222,3 +222,13 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* polish pass */
+.main-content h1 { font-size: clamp(32px, 4.5vw, 52px); line-height: 1.08; letter-spacing: -.035em; margin: 0 0 12px; text-wrap: balance; }
+.welcome-copy > p { font-size: 16px; }
+.hero-download { display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; padding: 14px 26px; font-size: 16px; text-decoration: none; }
+.panel h2, .about-section h2 { font-size: 22px; letter-spacing: -.02em; }
+.panel p, .feature-card p { font-size: 14px; }
+.download-button[hidden] { display: none; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; } }
