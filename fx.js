@@ -13,7 +13,12 @@ if(!calm&&'IntersectionObserver'in window){
   const io=new IntersectionObserver((list)=>list.forEach((e)=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.1});
   document.querySelectorAll('section').forEach((el)=>{el.classList.add('reveal');io.observe(el);});
 }
-if(!calm){
-  const glow=document.createElement('div');glow.className='spot';document.body.append(glow);
-  addEventListener('pointermove',(e)=>{glow.style.transform=`translate(${e.clientX}px,${e.clientY}px)`;});
+const bar=document.createElement('div');bar.className='progress';document.body.append(bar);
+const links=[...document.querySelectorAll('nav a')];
+function onScroll(){
+  const max=document.documentElement.scrollHeight-innerHeight;
+  bar.style.transform=`scaleX(${max>0?scrollY/max:0})`;
+  const atDownload=$('download').getBoundingClientRect().top<120;
+  links.forEach((a,i)=>a.classList.toggle('on',i===(atDownload?1:0)));
 }
+addEventListener('scroll',onScroll,{passive:true});onScroll();
