@@ -9,3 +9,7 @@ if(!calm){
   const icon=document.querySelector('.hello img');
   addEventListener('pointermove',(e)=>{icon.style.transform=`perspective(500px) rotateY(${(e.clientX/innerWidth-.5)*40}deg) rotateX(${(.5-e.clientY/innerHeight)*40}deg)`;});
 }
+if(!calm&&'IntersectionObserver'in window){
+  const io=new IntersectionObserver((list)=>list.forEach((e)=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.1});
+  document.querySelectorAll('section').forEach((el)=>{el.classList.add('reveal');io.observe(el);});
+}

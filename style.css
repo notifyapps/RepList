@@ -36,3 +36,20 @@ details{padding:10px 0;border-bottom:1px solid #333}
 summary{cursor:pointer;font-weight:700}
 ul{margin:0;padding-left:20px}
 li{padding:6px 0}
+/* motion */
+html{scroll-behavior:smooth}
+.box,.hello img,.primary-button,nav a,input{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,background-color .25s,border-color .25s}
+.steps .box:hover{transform:translateY(-8px);box-shadow:0 14px 30px #1479d755}
+.primary-button:hover{transform:translateY(-2px);background:#238ff0;box-shadow:0 8px 24px #1479d788}
+.primary-button:active{transform:scale(.96)}
+nav a:hover{transform:translateX(7px)}
+input:focus{border-color:#1479d7;box-shadow:0 0 0 4px #1479d744}
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+h1{animation:slide .8s cubic-bezier(.2,.8,.2,1) both}
+.hello img{animation:ring 3s ease-in-out infinite}
+.bar strong{animation:slide .8s both}
+details[open]{animation:slide .4s}
+@keyframes slide{from{opacity:0;transform:translateX(-24px)}}
+@keyframes ring{50%{box-shadow:0 0 36px #1479d799}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
