@@ -1,0 +1,16 @@
+{
+  "name": "replist-access-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RepList username verification and private extension download",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "npx vercel dev"
+  },
+  "dependencies": {
+    "@vercel/blob": "^3.0.0"
+  }
+}
