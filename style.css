@@ -28,3 +28,8 @@ section{margin-bottom:34px}
 .helper:hover span{text-decoration:underline}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #5ab0ff;outline-offset:2px}
 @media(max-width:700px){aside{position:static;width:auto;margin-top:46px}main{margin:0;padding:20px}.hello{flex-direction:column;text-align:center}.bar{font-size:14px}}
+aside{overflow-y:auto}
+section{scroll-margin-top:60px}
+.label{margin:18px 0 4px;padding-top:12px;border-top:1px solid #444;color:#999}
+.side-button{display:block;margin-top:18px;padding:10px;border-radius:4px;background:#1479d7;color:#fff;text-align:center;text-decoration:none}
+nav a:hover{background:#1d1d1d}
