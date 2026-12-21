@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0c">
+  <meta name="description" content="RepList brings useful tools and a smoother experience to Repblox.">
+  <title>RepList — Extension</title>
+  <link rel="icon" href="/assets/replist-icon.png">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="RepList home">
+        <img src="/assets/replist-icon.png" alt="" width="42" height="42">
+        <span>Rep<b>List</b><small>REPLOX EXTENSION</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+      <nav class="navigation" id="navigation" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#access">Access</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">Built for Repblox</span>
+          <h1>A smoother way to use Repblox.</h1>
+          <p>RepList is a browser extension with practical tools designed to make your Repblox experience feel better.</p>
+          <a class="button" href="#about">Explore RepList <span aria-hidden="true">↘</span></a>
+        </div>
+        <img class="hero-mark" src="/assets/replist-icon.png" alt="">
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-heading">
+          <span class="eyebrow">The extension</span>
+          <h2>Focused tools. Less friction.</h2>
+          <p>RepList is independent from Repblox and is distributed as a browser extension.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">01</span>
+            <h3>Made for your workflow</h3>
+            <p>Useful browser tools gathered into one lightweight extension.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">02</span>
+            <h3>Simple to get started</h3>
+            <p>Install RepList in your browser and follow the included setup steps.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">03</span>
+            <h3>Built independently</h3>
+            <p>This website and the RepList extension operate separately from Repblox.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="access-panel" id="access">
+        <div class="access-symbol" aria-hidden="true">i</div>
+        <div>
+          <span class="eyebrow">Access</span>
+          <h2>Downloads aren’t available on this static site.</h2>
+          <p>This version contains only frontend files. It can’t check Repblox usernames or protect extension downloads.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>RepList <span id="year"></span></span>
+      <span>Independent from Repblox</span>
+    </footer>
+  </div>
+</body>
+</html>
