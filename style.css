@@ -21,12 +21,12 @@ label{display:block;margin-bottom:6px}
 input{flex:1;min-width:200px;padding:10px;background:#111;color:#fff;border:1px solid #555;font:inherit}
 .primary-button{display:inline-block;padding:10px 22px;background:#1479d7;color:#fff;border:0;border-radius:4px;font:inherit;text-decoration:none;cursor:pointer}
 .foot{color:#999;margin-top:30px}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #5ab0ff;outline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:2px}
 @media(max-width:700px){aside{position:static;width:auto;margin-top:46px}main{margin:0;padding:20px}.hello{flex-direction:column;text-align:center}.bar{font-size:14px}}
 
 section{margin-bottom:32px}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-.steps .box{border-top:3px solid #1479d7}
+.steps .box{border-top:3px solid #fff}
 .drop{position:fixed;top:-40px;width:28px;opacity:.12;pointer-events:none;animation:fall linear infinite}
 @keyframes fall{to{transform:translateY(115vh) rotate(360deg)}}
 .hello img{transition:transform .1s}
@@ -39,11 +39,11 @@ li{padding:6px 0}
 /* motion */
 html{scroll-behavior:smooth}
 .box,.hello img,.primary-button,nav a,input{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,background-color .25s,border-color .25s}
-.steps .box:hover{transform:translateY(-8px);box-shadow:0 14px 30px #1479d755}
-.primary-button:hover{transform:translateY(-2px);background:#238ff0;box-shadow:0 8px 24px #1479d788}
+.steps .box:hover{transform:translateY(-8px);box-shadow:0 14px 30px #ffffff55}
+.primary-button:hover{transform:translateY(-2px);background:#238ff0;box-shadow:0 8px 24px #ffffff99}
 .primary-button:active{transform:scale(.96)}
 nav a:hover{transform:translateX(7px)}
-input:focus{border-color:#1479d7;box-shadow:0 0 0 4px #1479d744}
+input:focus{border-color:#fff;box-shadow:0 0 0 4px #ffffff44}
 .reveal{opacity:0;transform:translateY(32px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
 .reveal.in{opacity:1;transform:none}
 h1{animation:slide .8s cubic-bezier(.2,.8,.2,1) both}
@@ -51,5 +51,17 @@ h1{animation:slide .8s cubic-bezier(.2,.8,.2,1) both}
 .bar strong{animation:slide .8s both}
 details[open]{animation:slide .4s}
 @keyframes slide{from{opacity:0;transform:translateX(-24px)}}
-@keyframes ring{50%{box-shadow:0 0 36px #1479d799}}
+@keyframes ring{50%{box-shadow:0 0 36px #ffffffaa}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+/* white glow */
+.primary-button{background:#fff;color:#000;font-weight:700;box-shadow:0 0 18px #ffffff66}
+.primary-button:hover{background:#fff}
+h1{text-shadow:0 0 22px #ffffffaa}
+h2{text-shadow:0 0 14px #ffffff66}
+.box{border:1px solid #ffffff26;box-shadow:0 0 22px #ffffff14}
+.box:hover{border-color:#ffffff88;box-shadow:0 0 32px #ffffff40}
+.drop{opacity:.3;filter:drop-shadow(0 0 8px #fff)}
+.spot{position:fixed;left:0;top:0;width:420px;height:420px;margin:-210px;border-radius:50%;pointer-events:none;background:radial-gradient(#ffffff1f,#0000 65%)}
+.box{position:relative;overflow:hidden}
+.box::after{content:"";position:absolute;inset:0 auto 0 -60%;width:40%;background:linear-gradient(100deg,#0000,#ffffff1a,#0000);pointer-events:none}
+.box:hover::after{left:130%;transition:left .8s}
