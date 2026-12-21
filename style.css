@@ -21,50 +21,10 @@ label{display:block;margin-bottom:6px}
 input{flex:1;min-width:200px;padding:10px;background:#111;color:#fff;border:1px solid #555;font:inherit}
 .primary-button{display:inline-block;padding:10px 22px;background:#1479d7;color:#fff;border:0;border-radius:4px;font:inherit;text-decoration:none;cursor:pointer}
 .foot{color:#999;margin-top:30px}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:2px}
+section{margin-bottom:34px}
+.helpers{display:flex;flex-wrap:wrap;gap:16px}
+.helper{width:99px;text-align:center;color:#ddd;text-decoration:none;font-weight:300}
+.helper img,.helper b{display:grid;place-items:center;width:99px;height:99px;border-radius:50%;background:#2e2e2e;font-size:40px;margin-bottom:6px}
+.helper:hover span{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #5ab0ff;outline-offset:2px}
 @media(max-width:700px){aside{position:static;width:auto;margin-top:46px}main{margin:0;padding:20px}.hello{flex-direction:column;text-align:center}.bar{font-size:14px}}
-
-section{margin-bottom:32px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-.steps .box{border-top:3px solid #fff}
-.drop{position:fixed;top:-40px;width:28px;opacity:.12;pointer-events:none;animation:fall linear infinite}
-@keyframes fall{to{transform:translateY(115vh) rotate(360deg)}}
-.hello img{transition:transform .1s}
-.col{max-width:1400px}
-.big{font-size:24px}
-details{padding:10px 0;border-bottom:1px solid #333}
-summary{cursor:pointer;font-weight:700}
-ul{margin:0;padding-left:20px}
-li{padding:6px 0}
-/* motion */
-html{scroll-behavior:smooth}
-.box,.hello img,.primary-button,nav a,input{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,background-color .25s,border-color .25s}
-.steps .box:hover{transform:translateY(-8px);box-shadow:0 14px 30px #ffffff55}
-.primary-button:hover{transform:translateY(-2px);background:#238ff0;box-shadow:0 8px 24px #ffffff99}
-.primary-button:active{transform:scale(.96)}
-nav a:hover{transform:translateX(7px)}
-input:focus{border-color:#fff;box-shadow:0 0 0 4px #ffffff44}
-.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
-.reveal.in{opacity:1;transform:none}
-h1{animation:slide .8s cubic-bezier(.2,.8,.2,1) both}
-.hello img{animation:ring 3s ease-in-out infinite}
-.bar strong{animation:slide .8s both}
-details[open]{animation:slide .4s}
-@keyframes slide{from{opacity:0;transform:translateX(-24px)}}
-@keyframes ring{50%{box-shadow:0 0 36px #ffffffaa}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-/* white glow */
-.primary-button{background:#fff;color:#000;font-weight:700;box-shadow:0 0 18px #ffffff66}
-.primary-button:hover{background:#fff}
-h1{text-shadow:0 0 22px #ffffffaa}
-h2{text-shadow:0 0 14px #ffffff66}
-.box{border:1px solid #ffffff26;box-shadow:0 0 22px #ffffff14}
-.box:hover{border-color:#ffffff88;box-shadow:0 0 32px #ffffff40}
-.drop{opacity:.3;filter:drop-shadow(0 0 8px #fff)}
-.box{position:relative;overflow:hidden}
-.box::after{content:"";position:absolute;inset:0 auto 0 -60%;width:40%;background:linear-gradient(100deg,#0000,#ffffff1a,#0000);pointer-events:none}
-.box:hover::after{left:130%;transition:left .8s}
-
-.progress{position:fixed;top:46px;left:0;right:0;height:3px;background:#fff;box-shadow:0 0 12px #fff;transform-origin:left;transform:scaleX(0);z-index:3}
-nav a{border-radius:6px;padding-left:10px}
-nav a.on{background:#ffffff1a;box-shadow:0 0 16px #ffffff33}
